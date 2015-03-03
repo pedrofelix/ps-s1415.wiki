@@ -10,3 +10,5 @@
 * Use [Huboard](https://huboard.com/) for issue management using a Kanban-like board.
 
 * All the project artifacts, including design documents and reports, should be stored in the GitHub repository or in the GitHub wiki.
+
+* The private GitHub repositories will be created by the teaching team under the https://github.com/isel-leic-ps organization.
