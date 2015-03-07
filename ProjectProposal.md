@@ -2,7 +2,7 @@
 
 The proposal describes the project's context, goals, deliverables and schedule.
 It has two main goals:
-* Provide a characterization of the project motivation and outcomes to a reader, namely the teaching staff.
+* Provide a characterization of the project motivation and outcomes to an external reader, namely the teaching staff.
 * Serve as a first plan for the project scheduling and development.
  
 The project proposal should include:
